@@ -13,6 +13,11 @@
             margin: 20px;
             text-align: center;
         }
+        #logo {
+            width: 150px; /* Ajusta si es necesario */
+            height: auto;
+            margin-bottom: 10px;
+        }
         h1 {
             font-weight: bold;
         }
@@ -52,24 +57,25 @@
             padding: 20px;
             border-radius: 10px;
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
-            width: 300px; /* Ajustado para no ser tan grande */
-            height: auto; /* Se ajusta al contenido, no fijo */
-            font-size: 16px; /* Más grande para cubrir el recuadro */
+            width: 300px;
+            height: auto;
+            font-size: 16px;
         }
         #kpiList ul {
-            list-style-type: disc; /* Viñetas • */
+            list-style-type: disc;
             padding-left: 20px;
         }
         #kpiList li {
             margin: 10px 0;
         }
         .valor {
-            font-size: 16px; /* Resultados más grandes */
+            font-size: 16px;
             font-weight: normal;
         }
     </style>
 </head>
 <body>
+    <img id="logo" src="Logo.png" alt="Logo de la Empresa">
     <h1>Hola! Coloca tu Dni para saber tus indicadores.</h1>
     <input type="number" id="dniInput" placeholder="Ingresa tu DNI (solo números)">
     <button onclick="consultarPerformance()">Consultar</button>
